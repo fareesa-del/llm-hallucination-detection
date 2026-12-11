@@ -1,6 +1,4 @@
 # llm-hallucination-detection
-An NLP-based machine learning system for detecting potential hallucinations in LLM-generated responses using text classification and linguistic feature extraction. Exploring claim verification, RAG, and web search integration to improve factual reliability.
-# LLM Hallucination Detection
 
 ## Overview
 This project explores the detection of hallucinations in Large Language Model (LLM) responses using machine learning and Natural Language Processing (NLP). It uses the HaluEval dataset to classify responses as hallucinated or non-hallucinated.
