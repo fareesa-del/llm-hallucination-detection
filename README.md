@@ -55,3 +55,10 @@ These results are from the current experimental setup and do not represent a com
 
 ## Project Status
 This project is currently under development. The existing notebook focuses on machine learning-based hallucination classification, while fact verification and RAG integration are planned extensions.
+
+## How to Run
+
+1. Clone or download this repository.
+2. Open the notebook: [LLM_hallucination_detector.ipynb](LLM_hallucination_detector.ipynb)
+3. Run the notebook in Google Colab or Jupyter Notebook.
+4. Install the required dependencies if they are not already installed.
